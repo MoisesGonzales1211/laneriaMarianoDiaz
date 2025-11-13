@@ -1,0 +1,24 @@
+<nav class="navbar">
+  <div class="navbar-inner">
+
+    <a class="brand" routerLink="">
+      <img src="/logOri.jpg" alt="logo" class="brand-logo" />
+      <span class="brand-text"><h2>Laneria Mariano Diaz</h2></span>
+    </a>
+
+    
+    <div class="nav-center">
+      <form class="search-form" (submit)="$event.preventDefault(); onSearch()">
+        <div class="search-wrapper">
+          <input type="text" placeholder="Buscar productos..." [(ngModel)]="searchQuery" name="q" class="search-input" />
+          <button type="submit" class="search-icon" aria-label="Buscar"></button>
+        </div>
+      </form>
+    </div>
+
+    <div class="nav-actions">
+      <button class="login-btn" (click)="onLogin()">Iniciar sesión</button>
+      <a class="cart" routerLink="/carrito">Carrito</a>
+    </div>
+  </div>
+</nav>

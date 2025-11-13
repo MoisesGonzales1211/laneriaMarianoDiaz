@@ -1,0 +1,116 @@
+.navbar{
+  /* Header con fondo pero sin bordes */
+  background: #cb9bde;
+  
+  padding: 0px; /* delegamos el espaciado a .navbar-inner */
+  width: 100%;
+}
+
+.navbar-inner{
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* brand a la izq, acciones a la der */
+  gap: 20px; /* separación entre columnas */
+  max-width: 1200px; /* opcional: centra contenido si usas contenedor */
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 64px; /* altura mínima del header */
+}
+
+.brand{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  color: #333;
+  text-decoration: none;
+  font-size: 1.25rem;
+  background: transparent;
+}
+
+.brand-text{
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.6rem;
+  color: #fff;
+}
+
+.brand-logo{
+  width: 80px;
+  height: 80px;
+  display: inline-block;
+  border-radius: 50%;
+  object-fit: cover;
+  background: transparent;
+}
+
+.nav-actions{
+  background: transparent;
+}
+
+.nav-actions .cart{
+  background: #f7f8f9;
+  color: #090909;
+  padding: 10px 14px;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+/* Búsqueda y login */
+.nav-center{
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+}
+.search-form{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.search-wrapper{
+  position: relative;
+}
+.search-input{
+  padding: 8px 44px 8px 14px; /* espacio para el icono a la derecha */
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 30px;
+  min-width: 500px; /* más larga */
+}
+.search-icon{
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  /* usar SVG desde assets en background para no inlinear el icono */
+  background-image: url('/assets/icons/search.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px 18px;
+  color: #0a0a0a; /* color del icono (usa currentColor dentro del SVG) */
+}
+.login-btn{
+  margin-right:8px;
+  padding:10px 14px;
+  background:#fff;
+  border:1px solid rgba(255,255,255,0.2);
+  color:#111010;
+  border-radius:30px;
+  cursor:pointer;
+}
+
+@media (max-width: 1000px){
+  .search-input{ min-width: 220px; }
+}
+
+@media (max-width: 700px){
+  .search-input{ min-width: 120px; }
+  .nav-center{ display:none; }
+}

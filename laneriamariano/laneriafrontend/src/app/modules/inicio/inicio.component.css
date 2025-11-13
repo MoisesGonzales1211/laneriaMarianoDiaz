@@ -1,0 +1,12 @@
+.inicio-container{
+  padding: 24px;
+  text-align: center;
+}
+.inicio-header h1{
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+.inicio-main{
+  margin-top: 16px;
+  color: #555;
+}
